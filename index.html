@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nurul Annisa | Finance & Creative Portfolio</title>
+    <meta name="description" content="Portfolio of Nurul Annisa, a Finance Graduate and Creative Enthusiast experienced in Treasury and Content Creation.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">NA<span>.</span></a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#home" class="nav__link active">Home</a></li>
+                    <li><a href="#about" class="nav__link">About</a></li>
+                    <li><a href="#experience" class="nav__link">Journey</a></li>
+                    <li><a href="#skills" class="nav__link">Skills</a></li>
+                    <li><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="ph ph-moon"></i>
+                </button>
+            </nav>
+            <button class="mobile-toggle" aria-label="Menu">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <span class="hero__subtitle">Hello, I'm</span>
+                    <h1 class="hero__title">Nurul Annisa</h1>
+                    <p class="hero__description">
+                        A dedicated <strong>Finance Graduate</strong> with a flair for <strong>Creative Content</strong>. 
+                        Bridging the gap between precise financial reporting and engaging visual storytelling.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#contact" class="btn btn--primary">Get in Touch</a>
+                        <a href="CV_Nurul Annisa.pdf" class="btn btn--outline" download>Download CV <i class="ph ph-download-simple"></i></a>
+                    </div>
+                </div>
+                <div class="hero__image-wrapper">
+                    <div class="hero__image-blob"></div>
+                    <img src="assets/rull.png" alt="Nurul Annisa Portrait" class="hero__image">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about">
+            <div class="container">
+                <h2 class="section__title">About Me</h2>
+                <div class="about__content">
+                    <div class="about__text">
+                        <p>
+                            I am a fresh graduate from <strong>Universitas Esa Unggul</strong> with a strong background in financial management and administration. 
+                            My journey includes serving as a <strong>Treasurer (Bendahara)</strong>, where I honed my skills in bookkeeping, financial reporting (daily to annual), and budget management.
+                        </p>
+                        <p>
+                            Beyond the numbers, I am passionate about creativity. I am proficient in tools like <strong>Canva</strong> and <strong>CapCut</strong>, enabling me to produce engaging visual content. 
+                            I also hold a certification as an <strong>Ahli K3 Umum</strong> (General OHS Expert), demonstrating my commitment to safety and compliance standards.
+                        </p>
+                    </div>
+                    <div class="about__stats">
+                        <div class="stat-card">
+                            <span class="stat-card__number">2+</span>
+                            <span class="stat-card__label">Years Treasury Experience</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-card__number"><i class="ph ph-certificate"></i></span>
+                            <span class="stat-card__label">Certified OHS Expert</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section (Journey) -->
+        <section id="experience" class="section journey">
+            <div class="container">
+                <h2 class="section__title">My Journey</h2>
+                <div class="timeline">
+                    <!-- Item 1 -->
+                    <div class="timeline__item">
+                        <div class="timeline__marker"></div>
+                        <div class="timeline__content">
+                            <span class="timeline__date">Jan 2021 - Feb 2023</span>
+                            <h3 class="timeline__role">Treasurer (Bendahara)</h3>
+                            <h4 class="timeline__org">Organization/Community Name</h4> <!-- Note: CV didn't specify org name, generic placeholder -->
+                            <ul class="timeline__details">
+                                <li>Managed all aspects of financial administration and bookkeeping.</li>
+                                <li>Prepared accurate daily, monthly, and annual financial reports.</li>
+                                <li>Oversaw cash flow and budget allocation for operational activities.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="timeline__item">
+                        <div class="timeline__marker"></div>
+                        <div class="timeline__content">
+                            <span class="timeline__date">Graduated 2024 (Est)</span>
+                            <h3 class="timeline__role">Bachelor's Degree</h3>
+                            <h4 class="timeline__org">Universitas Esa Unggul</h4>
+                            <p>Focus on Finance / Accounting / Management.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills">
+            <div class="container">
+                <h2 class="section__title">Skills & Tools</h2>
+                <div class="skills__grid">
+                    <!-- Hard Skills -->
+                    <div class="skill-card">
+                        <i class="ph ph-money w-8 h-8"></i>
+                        <h3>Financial Reporting</h3>
+                        <p>Bookkeeping, Cash Flow, Budgeting</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="ph ph-file-text"></i>
+                        <h3>Administration</h3>
+                        <p>Data Entry, Archiving, Documentation</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="ph ph-shield-check"></i>
+                        <h3>K3 (OHS) General</h3>
+                        <p>Occupational Health & Safety Certified</p>
+                    </div>
+                    <!-- Tools -->
+                    <div class="skill-card">
+                        <i class="ph ph-microsoft-excel-logo"></i>
+                        <h3>Microsoft Office</h3>
+                        <p>Excel (Advanced), Word, PowerPoint</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="ph ph-paint-brush"></i>
+                        <h3>Canva</h3>
+                        <p>Graphic Design, Presentations</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="ph ph-video-camera"></i>
+                        <h3>CapCut</h3>
+                        <p>Video Editing, Content Creation</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact">
+            <div class="container contact__container">
+                <div class="contact__info">
+                    <h2 class="section__title text-left">Let's Connect</h2>
+                    <p>I'm open to opportunities in Finance, Administration, or Creative roles. Feel free to reach out!</p>
+                    <ul class="contact__links">
+                        <li>
+                            <a href="mailto:nurul.annisa@example.com" class="contact__link">
+                                <i class="ph ph-envelope-simple"></i>
+                                <span>nurul.annisa@example.com</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="contact__link">
+                                <i class="ph ph-linkedin-logo"></i>
+                                <span>LinkedIn Profile</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="contact__link">
+                                <i class="ph ph-whatsapp-logo"></i>
+                                <span>+62 812-3456-7890</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Simple form for visual representation -->
+                <form class="contact__form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Your Email">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="4" placeholder="How can I help you?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <p>&copy; 2024 Nurul Annisa. All rights reserved.</p>
+            <div class="footer__socials">
+                <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                <a href="#"><i class="ph ph-linkedin-logo"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script (Placeholder for now) -->
+    <script src="script.js"></script>
+</body>
+</html>

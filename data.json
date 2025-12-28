@@ -1,0 +1,157 @@
+{
+    "profile": {
+        "name": "Nurul Annisa",
+        "tagline": "Oceanography Graduate & GIS Specialist",
+        "subtitle": "Hello, I'm",
+        "description": "A dedicated <strong>Oceanography Graduate</strong> from Universitas Diponegoro with expertise in <strong>GIS, Data Processing, and Marine Conservation</strong>. Bridging the gap between spatial analysis and environmental sustainability.",
+        "image": "assets/rull.png",
+        "cv": "CV_Nurul Annisa.pdf",
+        "phone": "082181342731",
+        "email": "nrl.ans26@gmail.com",
+        "location": "Palembang, Sumatera Selatan",
+        "linkedin": "https://www.linkedin.com/in/nurulannisa26"
+    },
+    "about": {
+        "paragraphs": [
+            "I am a <strong>Fresh Graduate</strong> from <strong>Universitas Diponegoro</strong>, majoring in Oceanography, with hands-on experience in GIS, mapping, data processing, environmental conservation, and financial management. I have completed K3 training and possess skills in spatial data analysis and financial transaction recording to support accurate and timely budget reporting.",
+            "I am ready to face new challenges, adapt quickly, and am committed to making real contributions to company development and achieving shared goals. I also hold certifications as an <strong>Ahli K3 Umum</strong> (General OHS Expert) and <strong>One Star Scuba Diver</strong>."
+        ],
+        "stats": [
+            {
+                "value": "3.72",
+                "label": "GPA (out of 4.00)",
+                "icon": null
+            },
+            {
+                "value": null,
+                "label": "Certified OHS Expert & Scuba Diver",
+                "icon": "ph-certificate"
+            }
+        ]
+    },
+    "experience": [
+        {
+            "date": "April - October 2025",
+            "role": "Staff GIS (Contract)",
+            "organization": "Universitas Sriwijaya - Palembang",
+            "description": null,
+            "details": [
+                "Collected, processed, and analyzed spatial and non-spatial data using GIS software for swamp land optimization planning.",
+                "Prepared, updated, and managed thematic maps for map layouts, work area boundaries, topography, and infrastructure based on project needs.",
+                "Coordinated with operational teams, surveyors, and related parties in land use planning and evaluation."
+            ]
+        },
+        {
+            "date": "August - November 2022",
+            "role": "Marine Conservation Intern",
+            "organization": "PT. Bhimasena Power Indonesia - Batang",
+            "description": null,
+            "details": [
+                "Prepared materials and equipment for coral reef restoration and water parameter measurement.",
+                "Processed data: recorded coral size, coral species, and water parameters.",
+                "Coordinated reports to ensure all teams completed daily activity reports including data and material completeness."
+            ]
+        },
+        {
+            "date": "February 2021 - February 2023",
+            "role": "Treasurer (Staff Bendahara)",
+            "organization": "Marine Diving Club - Universitas Diponegoro",
+            "description": null,
+            "details": [
+                "Managed all financial aspects, daily transaction recording, receivables monitoring, and income/expense tracking.",
+                "Coordinated with team members for activity funds and prepared accurate monthly and annual financial reports."
+            ]
+        },
+        {
+            "date": "August 2020 - September 2024",
+            "role": "Bachelor's Degree in Oceanography (S1)",
+            "organization": "Universitas Diponegoro",
+            "description": "GPA: 3.72/4.00. Thesis: Study of Tidal Flood Inundation Area Based on Multi-Temporal Sentinel-1 SAR Satellite Image Analysis.",
+            "details": null
+        }
+    ],
+    "skills": [
+        {
+            "icon": "ph-map-trifold",
+            "title": "GIS & Mapping",
+            "description": "ArcGIS, Google Earth Engine, EsaSNAP"
+        },
+        {
+            "icon": "ph-chart-line-up",
+            "title": "Data Processing",
+            "description": "Spatial & Non-spatial Data Analysis"
+        },
+        {
+            "icon": "ph-waves",
+            "title": "Marine Conservation",
+            "description": "Coral Restoration, Water Parameters"
+        },
+        {
+            "icon": "ph-money",
+            "title": "Financial Management",
+            "description": "Bookkeeping, Transaction Recording"
+        },
+        {
+            "icon": "ph-shield-check",
+            "title": "K3 (OHS) General",
+            "description": "Certified from Kemnaker (Dec 2024)"
+        },
+        {
+            "icon": "ph-fish",
+            "title": "Scuba Diving",
+            "description": "One Star Scuba Diver (POSSI)"
+        },
+        {
+            "icon": "ph-microsoft-excel-logo",
+            "title": "Microsoft Office",
+            "description": "Excel, Word, PowerPoint"
+        },
+        {
+            "icon": "ph-paint-brush",
+            "title": "Canva & CapCut",
+            "description": "Graphic Design, Video Editing"
+        }
+    ],
+    "contact": {
+        "intro": "I'm open to opportunities in GIS, Environmental Research, Marine Conservation, or Administration roles. Feel free to reach out!",
+        "links": [
+            {
+                "type": "email",
+                "icon": "ph-envelope-simple",
+                "label": "nrl.ans26@gmail.com",
+                "href": "mailto:nrl.ans26@gmail.com"
+            },
+            {
+                "type": "linkedin",
+                "icon": "ph-linkedin-logo",
+                "label": "LinkedIn Profile",
+                "href": "https://www.linkedin.com/in/nurulannisa26"
+            },
+            {
+                "type": "whatsapp",
+                "icon": "ph-whatsapp-logo",
+                "label": "+62 821-8134-2731",
+                "href": "https://wa.me/6282181342731"
+            },
+            {
+                "type": "location",
+                "icon": "ph-map-pin",
+                "label": "Palembang, Sumatera Selatan",
+                "href": "#"
+            }
+        ]
+    },
+    "footer": {
+        "copyright": "© 2024 Nurul Annisa. All rights reserved.",
+        "socials": [
+            {
+                "icon": "ph-instagram-logo",
+                "href": "#"
+            },
+            {
+                "icon": "ph-linkedin-logo",
+                "href": "https://www.linkedin.com/in/nurulannisa26"
+            }
+        ]
+    }
+}
